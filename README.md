@@ -1,2 +1,2 @@
-# Weather-Forecast-Project
+# Test-Project
 SheCodes Plus course project
